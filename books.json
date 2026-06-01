@@ -1,0 +1,162 @@
+[
+    {
+        "title": "Дракон (СИ)",
+        "writer": "Юлия Чернявская",
+        "genre": "Боевая фантастика",
+        "release": "2018",
+        "book_path": "books/Дракон (СИ).txt",
+        "img_src": "1588072952_chernyavskaya_drakon.jpeg"
+    },
+    {
+        "title": "Горький пепел (СИ)",
+        "writer": "Ирина Котова",
+        "genre": "Боевая фантастика",
+        "release": "2019",
+        "book_path": "books/Горький пепел (СИ).txt",
+        "img_src": "1576586703_kotova_korolevskaya-krov-_9_gorkiy-pepel.jpg"
+    },
+    {
+        "title": "Техномаг отморозок. Технарь (СИ)",
+        "writer": "Владимир Кунин",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Техномаг отморозок. Технарь (СИ).txt",
+        "img_src": "1510649758_tiekhnomagh_otmorozok._tiekhnar_-_vladimir_kunin.jpg"
+    },
+    {
+        "title": "Магия тени (СИ)",
+        "writer": "Ирина Лазаренко",
+        "genre": "Боевая фантастика",
+        "release": "2019",
+        "book_path": "books/Магия тени (СИ).txt",
+        "img_src": "1549289328_lazarenko_irina-magiya_teni.jpg"
+    },
+    {
+        "title": "Магия дружбы (СИ)",
+        "writer": "Ирина Лазаренко",
+        "genre": "Боевая фантастика",
+        "release": "2015",
+        "book_path": "books/Магия дружбы (СИ).txt",
+        "img_src": "1549194441_lazarenko_neizlechimye_1_magiya-druzhby.jpg"
+    },
+    {
+        "title": "Владыка (СИ)",
+        "writer": "Александра Лисина",
+        "genre": "Боевая фантастика",
+        "release": "2019",
+        "book_path": "books/Владыка (СИ).txt",
+        "img_src": "1549123182_lisina_tyomnyy-elf_2_vladyka.jpg"
+    },
+    {
+        "title": "Академия света и тьмы. Заклинательница духов (СИ)",
+        "writer": "Настя Любимка",
+        "genre": "Боевая фантастика",
+        "release": "2018",
+        "book_path": "books/Академия света и тьмы. Заклинательница духов (СИ).txt",
+        "img_src": "1541237800_lyubimka_nastya_akademiya_sveta_i_tmyi__zaklinatelnitsa_duhov.jpg"
+    },
+    {
+        "title": "Инк (СИ)",
+        "writer": "Ольга Барбанель",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Инк (СИ).txt",
+        "img_src": "1514708687_ink_-_olgha_barbaniel.jpg"
+    },
+    {
+        "title": "Время орка (СИ)",
+        "writer": "Дмитрий Гарин",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Время орка (СИ).txt",
+        "img_src": "1514534897_vriemia_orka_-_dmitrii_garin.jpg"
+    },
+    {
+        "title": "Последний шаман Цитруса (СИ)",
+        "writer": "Тим Вернер",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Последний шаман Цитруса (СИ).txt",
+        "img_src": "1514449225_posliednii_shaman_tsitrusa_-_tim_viernier.jpg"
+    },
+    {
+        "title": "Боярин (СИ)",
+        "writer": "Роман Галкин",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Боярин (СИ).txt",
+        "img_src": "1514283036_boiarin_-_roman_galkin.jpg"
+    },
+    {
+        "title": "Грин & Дафэн. Наследие (СИ)",
+        "writer": "Григори Грин",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Грин & Дафэн. Наследие (СИ).txt",
+        "img_src": "1514275495_grin_i_dafen._nasliediie._-_grighori_grin.jpg"
+    },
+    {
+        "title": "Тринадцатая экспедиция (СИ)",
+        "writer": "Александр Александров",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Тринадцатая экспедиция (СИ).txt",
+        "img_src": "1514190554_trinadtsataia_ekspieditsiia_-_alieksandr_alieksandrov.jpg"
+    },
+    {
+        "title": "Ледяная пустошь (СИ)",
+        "writer": "Александр Мычко",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Ледяная пустошь (СИ).txt",
+        "img_src": "1514027011_liedianaia_pustosh_-_alieksandr_mychko.jpg"
+    },
+    {
+        "title": "Гвардеец Его величества (СИ)",
+        "writer": "Сергей Извольский",
+        "genre": "Боевая фантастика",
+        "release": "2016",
+        "book_path": "books/Гвардеец Его величества (СИ).txt",
+        "img_src": "1514020552_sten._gvardieiets_iegho_vielichiestva_-_sierghiei_izvolskii.jpg"
+    },
+    {
+        "title": "Боги не играют по правилам (СИ)",
+        "writer": "Андрей Акулов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Боги не играют по правилам (СИ).txt",
+        "img_src": "1513950450_boghi_nie_ighraiut_po_pravilam_-_andriei_akulov.jpg"
+    },
+    {
+        "title": "Атлант. Шаг за предел (СИ)",
+        "writer": "Сергей Шмидт",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Атлант. Шаг за предел (СИ).txt",
+        "img_src": "1513936549_atlant._shagh_za_priediel_-_sierghiei_shmidt.jpg"
+    },
+    {
+        "title": "Адам Вайт. Легенда сотен орбит (СИ)",
+        "writer": "Евгений Обабков",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Адам Вайт. Легенда сотен орбит (СИ).txt",
+        "img_src": "1513933191_adam_vait._lieghienda_sotien_orbit_-_ievghienii_obabkov.jpg"
+    },
+    {
+        "title": "Безмолвие полной Луны (СИ)",
+        "writer": "Николай Шмелёв",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Безмолвие полной Луны (СИ).txt",
+        "img_src": "1513862114_biezmolviie_polnoi_luny_-_nikolai_shmieliov.jpg"
+    },
+    {
+        "title": "Один за двоих (СИ)",
+        "writer": "Юлия Гай",
+        "genre": "Альтернативная история",
+        "release": "2017",
+        "book_path": "books/Один за двоих (СИ).txt",
+        "img_src": "1513852070_odin_za_dvoikh_-_iuliia_gai.jpg"
+    }
+]
