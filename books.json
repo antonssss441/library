@@ -8,14 +8,6 @@
         "img_src": "1588072952_chernyavskaya_drakon.jpeg"
     },
     {
-        "title": "Горький пепел (СИ)",
-        "writer": "Ирина Котова",
-        "genre": "Боевая фантастика",
-        "release": "2019",
-        "book_path": "books/Горький пепел (СИ).txt",
-        "img_src": "1576586703_kotova_korolevskaya-krov-_9_gorkiy-pepel.jpg"
-    },
-    {
         "title": "Техномаг отморозок. Технарь (СИ)",
         "writer": "Владимир Кунин",
         "genre": "Боевая фантастика",
@@ -38,22 +30,6 @@
         "release": "2015",
         "book_path": "books/Магия дружбы (СИ).txt",
         "img_src": "1549194441_lazarenko_neizlechimye_1_magiya-druzhby.jpg"
-    },
-    {
-        "title": "Владыка (СИ)",
-        "writer": "Александра Лисина",
-        "genre": "Боевая фантастика",
-        "release": "2019",
-        "book_path": "books/Владыка (СИ).txt",
-        "img_src": "1549123182_lisina_tyomnyy-elf_2_vladyka.jpg"
-    },
-    {
-        "title": "Академия света и тьмы. Заклинательница духов (СИ)",
-        "writer": "Настя Любимка",
-        "genre": "Боевая фантастика",
-        "release": "2018",
-        "book_path": "books/Академия света и тьмы. Заклинательница духов (СИ).txt",
-        "img_src": "1541237800_lyubimka_nastya_akademiya_sveta_i_tmyi__zaklinatelnitsa_duhov.jpg"
     },
     {
         "title": "Инк (СИ)",

@@ -104,11 +104,11 @@ def main():
             book_text_url = get_book_text_url(book_url)
             book_image_url = get_book_image_url(book_url)
             book['book_path'] = f'books/{book_name}.txt'
-            book['img_src'] = urlsplit(book_image_url).path.split("/")[-1]
-            all_books_info.append(book)
+            book['img_src'] = unquote(urlsplit(book_image_url).path.split("/")[-1])
             if book_text_url is None or book_image_url is None:
                 print(f'Ссылка на текстовый файл (.txt) для книги {book_name} не найдена\n')
                 continue
+            all_books_info.append(book)
             print(f'Ссылка на скачивание: {book_text_url}')
             print(f'Ссылка на изображения: {book_image_url}\n')
             if not args.skip_txt:
