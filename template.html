@@ -12,20 +12,44 @@
   </head>
   <body>
     <div class="container">
-      {% for book_chunk in books_chunks %}
+      <div class="row justify-content-center">
+        <nav aria-label="Page navigation example">
+          <ul class="pagination">
+            {% if current_page == 1 %}
+              <li class="page-item disabled"><a class="page-link" href="../pages/index-{{ current_page - 1 }}.html" tabindex="-1" aria-disabled="true">Назад</a></li>
+            {% else %}
+              <li class="page-item"><a class="page-link" href="../pages/index-{{ current_page - 1 }}.html">Назад</a></li>
+            {% endif %}
+            {% for page in range(1, total_pages + 1) %}
+              {% if page == current_page %}                
+                <li class="page-item active" aria-current="page"><a class="page-link" href="../pages/index-{{ page }}.html">{{ page }}<span class="sr-only">(current)</span></a></li>
+              {%else%}
+                <li class="page-item"><a class="page-link" href="../pages/index-{{ page }}.html">{{ page }}</a></li>
+              {% endif %}
+            {% endfor %}
+            {% if current_page == total_pages %}
+              <li class="page-item disabled"><a class="page-link" href="../pages/index-{{ current_page + 1 }}.html" tabindex="-1" aria-disabled="true">Вперед</a></li>
+            {% else %}
+              <li class="page-item"><a class="page-link" href="../pages/index-{{ current_page + 1 }}.html">Вперед</a></li>
+            {% endif %}
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <div class="container">
         <div class="row">
-          {% for book in book_chunk %}
-            <div class="col">
+          {% for book in books_chunks %}
+            <div class="col-md-6 mb-4">
               <div class="card mb-3" style="max-width: 540px;">
                 <div class="row no-gutters">
                   <div class="col-md-4">
-                    <img src="images/{{ book.img_src }}" class="card-img" alt="{{ book.title }}">
+                    <img src="../images/{{ book.img_src }}" class="card-img" alt="{{ book.title }}">
                   </div>
                   <div class="col-md-8">
                     <div class="card-body">
                       <h5 class="card-title">{{ book.title }}</h5>
                       <p class="card-text">{{ book.writer }}</p>
-                      <p class="card-text"><a href="{{book.book_path}}">Читать</a></p>
+                      <p class="card-text"><a href="../{{book.book_path}}">Читать</a></p>
                     </div>
                   </div>
                 </div>
@@ -33,7 +57,6 @@
             </div>
           {% endfor %}
         </div>
-      {% endfor %}
     </div>
   </div>
 

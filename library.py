@@ -45,7 +45,7 @@ def get_books_urls(start_page, end_page):
                 book_url = book.find('a')['href']
                 books_urls.append(book_url)
         except TimeoutError as timeout_err:
-            time.sleep(0)
+            time.sleep(15)
     return books_urls
 
 
