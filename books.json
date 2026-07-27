@@ -1,0 +1,1386 @@
+[
+    {
+        "title": "Забвение (СИ)",
+        "writer": "Black little rabbit",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Забвение (СИ).txt",
+        "img_src": "1513846087_zabvieniie_-_black_little_rabbit.jpg"
+    },
+    {
+        "title": "Шаг в небеса (СИ)",
+        "writer": "Борис Сапожников",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Шаг в небеса (СИ).txt",
+        "img_src": "1513766488_shagh_v_niebiesa_-_boris_sapozhnikov.jpg"
+    },
+    {
+        "title": "Боец (СИ)",
+        "writer": "Роман Добрый",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Боец (СИ).txt",
+        "img_src": "1513584843_boiets_-_roman_dobryi.jpg"
+    },
+    {
+        "title": "Опальный адмирал",
+        "writer": "Андрей Максимушкин",
+        "genre": "Альтернативная история",
+        "release": "2017",
+        "book_path": "books/Опальный адмирал.txt",
+        "img_src": "1513509668_opalnyi_admiral_-_andriei_maksimushkin.jpg"
+    },
+    {
+        "title": "Высшая раса (СИ)",
+        "writer": "Денис Агеев",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Высшая раса (СИ).txt",
+        "img_src": "1513438812_vysshaia_rasa_-_dienis_aghieiev.jpg"
+    },
+    {
+        "title": "Космофлот: Война и миры (СИ)",
+        "writer": "Андрей Чародейкин",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Космофлот: Война и миры (СИ).txt",
+        "img_src": "1513432885_kosmoflot__voina_i_miry_-_andriei_charodieikin.jpg"
+    },
+    {
+        "title": "Дом в Африке (СИ)",
+        "writer": "Михаил Баковец",
+        "genre": "Альтернативная история",
+        "release": "2017",
+        "book_path": "books/Дом в Африке (СИ).txt",
+        "img_src": "1513416288_dom_v_afrikie_-_mikhail_bakoviets.jpg"
+    },
+    {
+        "title": "Дорога в никуда (СИ)",
+        "writer": "Денис Агеев",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Дорога в никуда (СИ).txt",
+        "img_src": "1513342133_padshii_diemon._dorogha_v_nikuda_-_dienis_aghieiev.jpg"
+    },
+    {
+        "title": "От Земли к Андромеде (СИ)",
+        "writer": "Борис Мишарин",
+        "genre": "Боевая фантастика",
+        "release": "2016",
+        "book_path": "books/От Земли к Андромеде (СИ).txt",
+        "img_src": "1513269091_ot_ziemli_k_andromiedie_-_boris_misharin.jpg"
+    },
+    {
+        "title": "Гвардия, в огонь!",
+        "writer": "Юрий Корчевский",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Гвардия, в огонь!.txt",
+        "img_src": "1513515574_gvardiia_v_oghon_-_iurii_korchievskii.jpg"
+    },
+    {
+        "title": "Падший демон. Изгой (СИ)",
+        "writer": "Денис Агеев",
+        "genre": "Боевая фантастика",
+        "release": "2016",
+        "book_path": "books/Падший демон. Изгой (СИ).txt",
+        "img_src": "1513239044_padshii_diemon._izghoi_-_dienis_aghieiev.jpg"
+    },
+    {
+        "title": "Ремонтник (СИ)",
+        "writer": "Владимир Поселягин",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Ремонтник (СИ).txt",
+        "img_src": "1513194117_riemontnik_-_vladimir_posieliaghin.jpg"
+    },
+    {
+        "title": "Вечный. Выживший с «Ермака»",
+        "writer": "Роман Злотников",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Вечный. Выживший с «Ермака».txt",
+        "img_src": "1514036333_viechnyi._vyzhivshii_s___iermaka___-_ighor_minakov__alieksiei_volkov__roman_zlotnikov.jpg"
+    },
+    {
+        "title": "Девятый повелитель (СИ)",
+        "writer": "Сергей Турчанинов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Девятый повелитель (СИ).txt",
+        "img_src": "1513162254_dieviatyi_povielitiel_-_sierghiei_turchaninov.jpg"
+    },
+    {
+        "title": "Hurricane (СИ)",
+        "writer": "Snire Kooper",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Hurricane (СИ).txt",
+        "img_src": "1513154802_hurricane_-_snire_kooper.jpg"
+    },
+    {
+        "title": "End War (СИ)",
+        "writer": "Аннит Охэйо",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/End War (СИ).txt",
+        "img_src": "1513066026_end_war_-_annit_okheio__anatra_vikarti.jpg"
+    },
+    {
+        "title": "Зовите меня Норман (СИ)",
+        "writer": "Дмитрий Кутейников",
+        "genre": "Альтернативная история",
+        "release": "2017",
+        "book_path": "books/Зовите меня Норман (СИ).txt",
+        "img_src": "1513065747_zovitie_mienia_norman_-_dmitrii_kutieinikov.jpg"
+    },
+    {
+        "title": "Кей-пи, летопись боевого кота. Книга 1 (СИ)",
+        "writer": "Тимофей Клыков",
+        "genre": "Боевая фантастика",
+        "release": "2016",
+        "book_path": "books/Кей-пи, летопись боевого кота. Книга 1 (СИ).txt",
+        "img_src": "1512829081_kiei-pi_lietopis_boievogho_kota._knigha_1_-_timofiei_klykov.jpg"
+    },
+    {
+        "title": "Злая Игра (СИ)",
+        "writer": "Геннадий Башунов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Злая Игра (СИ).txt",
+        "img_src": "1512811799_zlaia_ighra_-_giennadii_bashunov.jpg"
+    },
+    {
+        "title": "Дартвуд (СИ)",
+        "writer": "Виталий Ильченко",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Дартвуд (СИ).txt",
+        "img_src": "1512810458_dartvud_-_vitalii_ilchienko.jpg"
+    },
+    {
+        "title": "Героический Режим (СИ)",
+        "writer": "Геннадий Башунов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Героический Режим (СИ).txt",
+        "img_src": "1512733687_gieroichieskii_riezhim_-_giennadii_bashunov.jpg"
+    },
+    {
+        "title": "Чудесная страна (СИ)",
+        "writer": "Валентин Егоров",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Чудесная страна (СИ).txt",
+        "img_src": "1512720829_chudiesnaia_strana_-_valientin_ieghorov.jpg"
+    },
+    {
+        "title": "Пробуждение (СИ)",
+        "writer": "Аннит Охэйо",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Пробуждение (СИ).txt",
+        "img_src": "1512719609_probuzhdieniie_-_annit_okheio.jpg"
+    },
+    {
+        "title": "Мечты \"сбываются\"... (СИ)",
+        "writer": "Катэр Вэй",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Мечты \"сбываются\"... (СИ).txt",
+        "img_src": "1512633748_miechty__sbyvaiutsia__._-_kater_vei.jpg"
+    },
+    {
+        "title": "Создатель эхоров (СИ)",
+        "writer": "Михаил Баковец",
+        "genre": "Альтернативная история",
+        "release": "2017",
+        "book_path": "books/Создатель эхоров (СИ).txt",
+        "img_src": "1513415809_sozdatiel_ekhorov_-_mikhail_bakoviets.jpg"
+    },
+    {
+        "title": "Патруль будущего (СИ)",
+        "writer": "Олеся Шалюкова",
+        "genre": "Боевая фантастика",
+        "release": "2015",
+        "book_path": "books/Патруль будущего (СИ).txt",
+        "img_src": "1512415902_dzhamp._patrul_budushchiegho_-_oliesia_shaliukova.jpg"
+    },
+    {
+        "title": "Третья стадия (СИ)",
+        "writer": "Александра Плотникова",
+        "genre": "Боевая фантастика",
+        "release": "2016",
+        "book_path": "books/Третья стадия (СИ).txt",
+        "img_src": "1512403934_trietia_stadiia_-_alieksandra_plotnikova__alisa_stroghanova.jpg"
+    },
+    {
+        "title": "Аванхальм. Чужая кровь (СИ)",
+        "writer": "Ник Клюев",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Аванхальм. Чужая кровь (СИ).txt",
+        "img_src": "1512298944_avankhalm._chuzhaia_krov_-_nik_kliuiev.jpg"
+    },
+    {
+        "title": "Из блокады (СИ)",
+        "writer": "Константин Волков",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Из блокады (СИ).txt",
+        "img_src": "1512297581_iz_blokady_-_konstantin_volkov.jpg"
+    },
+    {
+        "title": "Попутчик, москвич и водитель (СИ)",
+        "writer": "Игорь Шилов",
+        "genre": "Альтернативная история",
+        "release": "2017",
+        "book_path": "books/Попутчик, москвич и водитель (СИ).txt",
+        "img_src": "1512207628_poputchik_moskvich_i_voditiel_-_ighor_shilov.jpg"
+    },
+    {
+        "title": "Пыль (СИ)",
+        "writer": "Константин Проводив",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Пыль (СИ).txt",
+        "img_src": "1512122993_pyl_-_konstantin_provodiv.jpg"
+    },
+    {
+        "title": "Иллюзия",
+        "writer": "Сергей Тармашев",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Иллюзия.txt",
+        "img_src": "1513687310_illiuziia_-_sierghiei_tarmashiev.jpg"
+    },
+    {
+        "title": "Планета (СИ)",
+        "writer": "Сергей Бабичев",
+        "genre": "Боевая фантастика",
+        "release": "2016",
+        "book_path": "books/Планета (СИ).txt",
+        "img_src": "1512032740_planieta_-_sierghiei_babichiev.jpg"
+    },
+    {
+        "title": "По дороге могущества. Возрождение (СИ)",
+        "writer": "Алан Нукланд",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/По дороге могущества. Возрождение (СИ).txt",
+        "img_src": "1511960185_po_doroghie_moghushchiestva._vozrozhdieniie_-_alan_nukland.jpg"
+    },
+    {
+        "title": "Уверуй и Выживи! (СИ)",
+        "writer": "Velichayshiy",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Уверуй и Выживи! (СИ).txt",
+        "img_src": "1511943830_uvierui_i_vyzhivi_-_velichayshiy.jpg"
+    },
+    {
+        "title": "Оружие бога (СИ)",
+        "writer": "Геннадий Ищенко",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Оружие бога (СИ).txt",
+        "img_src": "1511898474_oruzhiie_bogha_-_giennadii_ishchienko.jpg"
+    },
+    {
+        "title": "Этрейтион: Маска для Артиста (СИ)",
+        "writer": "Гудвин",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Этрейтион: Маска для Артиста (СИ).txt",
+        "img_src": "1511856249_etrieition__maska_dlia_artista_-_gudvin.jpg"
+    },
+    {
+        "title": "В созвездии Семицветика (СИ)",
+        "writer": "Алексей Лавров",
+        "genre": "Альтернативная история",
+        "release": "2017",
+        "book_path": "books/В созвездии Семицветика (СИ).txt",
+        "img_src": "1511790737_v_sozviezdii_siemitsvietika_-_alieksiei_lavrov.jpg"
+    },
+    {
+        "title": "Обречённые жить (СИ)",
+        "writer": "Алексей Лавров",
+        "genre": "Альтернативная история",
+        "release": "2017",
+        "book_path": "books/Обречённые жить (СИ).txt",
+        "img_src": "1511774000_obriechionnyie_zhit_-_alieksiei_lavrov.jpg"
+    },
+    {
+        "title": "Приговор (СИ)",
+        "writer": "Геннадий Ищенко",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Приговор (СИ).txt",
+        "img_src": "1511692789_prighovor_-_giennadii_ishchienko.jpg"
+    },
+    {
+        "title": "Траки, маги, экипаж (СИ)",
+        "writer": "Коротыш Сердитый",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Траки, маги, экипаж (СИ).txt",
+        "img_src": "1511686354_traki_maghi_ekipazh_-_korotysh_sierdityi.jpg"
+    },
+    {
+        "title": "Жестокие звезды (СИ)",
+        "writer": "Д. К. Баймышев",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Жестокие звезды (СИ).txt",
+        "img_src": "1511621799_prietorianiets._zhiestokiie_zviezdy_-_d._k._baimyshiev.jpg"
+    },
+    {
+        "title": "Люгер (СИ)",
+        "writer": "Денис Владимиров",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Люгер (СИ).txt",
+        "img_src": "1511598564_liughier_-_dienis_vladimirov.jpg"
+    },
+    {
+        "title": "Рывок в неизвестность (СИ)",
+        "writer": "Александр Завадкин",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Рывок в неизвестность (СИ).txt",
+        "img_src": "1511597613_ryvok_v_nieizviestnost_-_alieksandr_zavadkin.jpg"
+    },
+    {
+        "title": "Расцвет и крах империй (СИ)",
+        "writer": "Алексей Большаков",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Расцвет и крах империй (СИ).txt",
+        "img_src": "1511597058_rastsviet_i_krakh_impierii_-_alieksiei_bolshakov.jpg"
+    },
+    {
+        "title": "Сердце Дракона. Нейросеть в мире боевых искусств (СИ)",
+        "writer": "Кирилл Клеванский",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Сердце Дракона. Нейросеть в мире боевых искусств (СИ).txt",
+        "img_src": "1511428175_cover.jpg"
+    },
+    {
+        "title": "Халявщик (СИ)",
+        "writer": "Акким Драников",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Халявщик (СИ).txt",
+        "img_src": "1511280816_khaliavshchik_-_akkim_dranikov.jpg"
+    },
+    {
+        "title": "Душа или жизнь (СИ)",
+        "writer": "Александр Гикало",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Душа или жизнь (СИ).txt",
+        "img_src": "1511266194_dusha_ili_zhizn_-_alieksandr_gikalo.jpg"
+    },
+    {
+        "title": "Джейтест",
+        "writer": "Борис Иванов",
+        "genre": "Боевая фантастика",
+        "release": "1999",
+        "book_path": "books/Джейтест.txt",
+        "img_src": "1511253906_dzhieitiest_-_boris_ivanov.jpg"
+    },
+    {
+        "title": "Полуночная звезда (ЛП)",
+        "writer": "Мэри Лю",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Полуночная звезда (ЛП).txt",
+        "img_src": "1511207815_polunochnaia_zviezda_-_mari_lu.jpg"
+    },
+    {
+        "title": "Бессмертный (СИ)",
+        "writer": "Николай Слимпер",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Бессмертный (СИ).txt",
+        "img_src": "1511252559_biessmiertnyi_-_nikolai_slimpier.jpg"
+    },
+    {
+        "title": "Карельский блицкриг (СИ)",
+        "writer": "Евгений Белогорский",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Карельский блицкриг (СИ).txt",
+        "img_src": "1511179889_karielskii_blitskrigh_-_ievghienii_bieloghorskii.jpg"
+    },
+    {
+        "title": "Хранитель. Первая война (СИ)",
+        "writer": "Алекс Лекс",
+        "genre": "Боевая фантастика",
+        "release": "2016",
+        "book_path": "books/Хранитель. Первая война (СИ).txt",
+        "img_src": "1511174310_khranitiel._piervaia_voina_-_alieks_lieks.jpg"
+    },
+    {
+        "title": "Виртмастер (СИ)",
+        "writer": "Виталий Саух",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Виртмастер (СИ).txt",
+        "img_src": "1511081702_virtmastier_-_vitalii_saukh.jpg"
+    },
+    {
+        "title": "Не время для игр (СИ)",
+        "writer": "Антон Текшин",
+        "genre": "Боевая фантастика",
+        "release": "2016",
+        "book_path": "books/Не время для игр (СИ).txt",
+        "img_src": "1510995248_nie_vriemia_dlia_ighr_-_anton_tiekshin.jpg"
+    },
+    {
+        "title": "Новый Шанс (СИ)",
+        "writer": "Иролий",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Новый Шанс (СИ).txt",
+        "img_src": "1510857097_novyi_shans_-_irolii.jpg"
+    },
+    {
+        "title": "История солдата (СИ)",
+        "writer": "Роман Диденко",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/История солдата (СИ).txt",
+        "img_src": "1510822245_istoriia_soldata_-_roman_didienko.jpg"
+    },
+    {
+        "title": "Эффект Зоны (СИ)",
+        "writer": "Галина Ландсберг",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Эффект Зоны (СИ).txt",
+        "img_src": "1510821149_effiekt_zony_-_galina_landsbiergh.jpg"
+    },
+    {
+        "title": "Звёздные Разрушители (СИ)",
+        "writer": "Алексей Михайлов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Звёздные Разрушители (СИ).txt",
+        "img_src": "1510751716_zviozdnyie_razrushitieli_-_alieksiei_mikhailov.jpg"
+    },
+    {
+        "title": "Помещик (СИ)",
+        "writer": "Константин Беличенко",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Помещик (СИ).txt",
+        "img_src": "1510681361_pomieshchik_-_konstantin_bielichienko.jpg"
+    },
+    {
+        "title": "Превратности судьбы (СИ)",
+        "writer": "Игорь Козырев",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Превратности судьбы (СИ).txt",
+        "img_src": "1510679177_prievratnosti_sudby_-_ighor_kozyriev.jpg"
+    },
+    {
+        "title": "Доказательство невозможного (СИ)",
+        "writer": "Семен Ломов",
+        "genre": "Боевая фантастика",
+        "release": "2014",
+        "book_path": "books/Доказательство невозможного (СИ).txt",
+        "img_src": "1510572710_dokazatielstvo_nievozmozhnogho_-_siemien_lomov.jpg"
+    },
+    {
+        "title": "Дедов оберег (СИ)",
+        "writer": "Виктор Дрожин",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Дедов оберег (СИ).txt",
+        "img_src": "1510572137_diedov_obieriegh_-_viktor_drozhin.jpg"
+    },
+    {
+        "title": "Культурные особенности (СИ)",
+        "writer": "Александр Зарубин",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Культурные особенности (СИ).txt",
+        "img_src": "1510562597_kulturnyie_osobiennosti_-_alieksandr_zarubin.jpg"
+    },
+    {
+        "title": "Скопированный (ЛП)",
+        "writer": "Эрин Боуман",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Скопированный (ЛП).txt",
+        "img_src": "1510515707_skopirovannyi_-_erin_bouman.jpg"
+    },
+    {
+        "title": "Скил (СИ)",
+        "writer": "Дмитрий Сиянов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Скил (СИ).txt",
+        "img_src": "1510397154_skil_-_dmitrii_siianov.jpg"
+    },
+    {
+        "title": "Диверсант",
+        "writer": "Василий Сахаров",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Диверсант.txt",
+        "img_src": "1512567567_diviersant_-_vasilii_sakharov.jpg"
+    },
+    {
+        "title": "Вечная осень нового мира (СИ)",
+        "writer": "Яромир Тишинский",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Вечная осень нового мира (СИ).txt",
+        "img_src": "1510129241_viechnaia_osien_novogho_mira_-_iaromir_tishinskii.jpg"
+    },
+    {
+        "title": "Мир Валькирий: Адаптация (СИ)",
+        "writer": "Алексей Ковальчук",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Мир Валькирий: Адаптация (СИ).txt",
+        "img_src": "1511371390_mir_valkirii__adaptatsiia_-_alieksiei_kovalchuk.jpg"
+    },
+    {
+        "title": "Смерть цвета бейсик",
+        "writer": "Александр Прост",
+        "genre": "Альтернативная история",
+        "release": "2017",
+        "book_path": "books/Смерть цвета бейсик.txt",
+        "img_src": "1510083035_smiert_tsvieta_bieisik_-_alieksandr_prost.jpg"
+    },
+    {
+        "title": "Белый или черный (СИ)",
+        "writer": "Максим Субботин",
+        "genre": "Боевая фантастика",
+        "release": "2015",
+        "book_path": "books/Белый или черный (СИ).txt",
+        "img_src": "1510052934_bielyi_ili_chiernyi_-_maksim_subbotin.jpg"
+    },
+    {
+        "title": "Сквозь Навь на броне (СИ)",
+        "writer": "Игорь Осипов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Сквозь Навь на броне (СИ).txt",
+        "img_src": "1509956825_skvoz_nav_na_bronie_-_ighor_osipov.jpg"
+    },
+    {
+        "title": "Нэстэ. Книга 2 (СИ)",
+        "writer": "Михаил Щукин",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Нэстэ. Книга 2 (СИ).txt",
+        "img_src": "1509900730_neste._knigha_2_-_mikhail_shchukin.jpg"
+    },
+    {
+        "title": "Пять Жизней Читера",
+        "writer": "Артем Каменистый",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Пять Жизней Читера.txt",
+        "img_src": "1509698319_piat_zhizniei_chitiera_-_artiem_kamienistyi.jpg"
+    },
+    {
+        "title": "Эволюция Расы. Мутант (СИ)",
+        "writer": "Александр Атаманов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Эволюция Расы. Мутант (СИ).txt",
+        "img_src": "1509631689_evoliutsiia_rasy._mutant_-_alieksandr_atamanov.jpg"
+    },
+    {
+        "title": "Побочная Личность (СИ)",
+        "writer": "Василий Горбунков",
+        "genre": "Альтернативная история",
+        "release": "2017",
+        "book_path": "books/Побочная Личность (СИ).txt",
+        "img_src": "1509613395_pobochnaia_lichnost_-_vasilii_gorbunkov.jpg"
+    },
+    {
+        "title": "Погребенные (СИ)",
+        "writer": "Иван Шаман",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Погребенные (СИ).txt",
+        "img_src": "1509538261_poghriebiennyie_-_ivan_shaman.jpg"
+    },
+    {
+        "title": "Странник и Вселенная (СИ)",
+        "writer": "Юрий Светлов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Странник и Вселенная (СИ).txt",
+        "img_src": "1509272017_strannik_i_vsieliennaia_-_iurii_svietlov.jpg"
+    },
+    {
+        "title": "Странник и Судьба (СИ)",
+        "writer": "Юрий Светлов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Странник и Судьба (СИ).txt",
+        "img_src": "1509267038_strannik_i_sudba_-_iurii_svietlov.jpg"
+    },
+    {
+        "title": "Большая охота",
+        "writer": "Игорь Черепнев",
+        "genre": "Альтернативная история",
+        "release": "2017",
+        "book_path": "books/Большая охота.txt",
+        "img_src": "1509182376_bolshaia_okhota_-_ighor_chieriepniev__dmitrii_zurkov.jpg"
+    },
+    {
+        "title": "Уровни Эдема (СИ)",
+        "writer": "Владимир Ильин",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Уровни Эдема (СИ).txt",
+        "img_src": "1509125242_urovni_ediema_-_vladimir_ilin.jpg"
+    },
+    {
+        "title": "Сорвавшийся с цепи",
+        "writer": "Роман Глушков",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Сорвавшийся с цепи.txt",
+        "img_src": "1509112011_sorvavshiisia_s_tsiepi_-_roman_glushkov.jpg"
+    },
+    {
+        "title": "Капеллан",
+        "writer": "Анатолий Дроздов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Капеллан.txt",
+        "img_src": "1509025033_kapiellan_-_anatolii_drozdov.jpg"
+    },
+    {
+        "title": "Город для хранящего (СИ)",
+        "writer": "Таня Гуркало",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Город для хранящего (СИ).txt",
+        "img_src": "1508927273_gorod_dlia_khraniashchiegho_-_tania_gurkalo.jpg"
+    },
+    {
+        "title": "Тамплиер. На Святой Руси",
+        "writer": "Юрий Корчевский",
+        "genre": "Альтернативная история",
+        "release": "2017",
+        "book_path": "books/Тамплиер. На Святой Руси.txt",
+        "img_src": "1508924459_tampliier._na_sviatoi_rusi_-_iurii_korchievskii.jpg"
+    },
+    {
+        "title": "Пленники Раздора (СИ)",
+        "writer": "Алёна Харитонова",
+        "genre": "Боевая фантастика",
+        "release": "2016",
+        "book_path": "books/Пленники Раздора (СИ).txt",
+        "img_src": "1508917568_plienniki_razdora_-_aliona_kharitonova__iekatierina_kazakova.jpg"
+    },
+    {
+        "title": "История миров: Блуждающие огни (СИ)",
+        "writer": "Анастасия Кашен-Баженова",
+        "genre": "Боевая фантастика",
+        "release": "2016",
+        "book_path": "books/История миров: Блуждающие огни (СИ).txt",
+        "img_src": "1508915686_istoriia_mirov__bluzhdaiushchiie_oghni_-_anastasiia_kashien-bazhienova.jpg"
+    },
+    {
+        "title": "По локоть в крови (СИ)",
+        "writer": "Екатерина Мансурова",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/По локоть в крови (СИ).txt",
+        "img_src": "1508866607_po_lokot_v_krovi_-_iekatierina_mansurova.jpg"
+    },
+    {
+        "title": "Терминатор. Книга 2 (СИ)",
+        "writer": "Андрей Киселев",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Терминатор. Книга 2 (СИ).txt",
+        "img_src": "1508866133_tierminator._chast_2_-_andriei_kisieliev.jpg"
+    },
+    {
+        "title": "Бредовый сон (СИ)",
+        "writer": "Илья Губанов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Бредовый сон (СИ).txt",
+        "img_src": "1508833273_briedovyi_son_-_ilia_gubanov.jpg"
+    },
+    {
+        "title": "Земля лишних. Побег",
+        "writer": "Андрей Круз",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Земля лишних. Побег.txt",
+        "img_src": "1508829389_ziemlia_lishnikh._pobiegh_-_andriei_kruz.jpg"
+    },
+    {
+        "title": "Терминатор. Книга 1 (СИ)",
+        "writer": "Андрей Киселев",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Терминатор. Книга 1 (СИ).txt",
+        "img_src": "1508828516_tierminator._chast_1_-_andriei_kisieliev.jpg"
+    },
+    {
+        "title": "Наемник",
+        "writer": "Алекс Каменев",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Наемник.txt",
+        "img_src": "1508768811_naiemnik_-_alieks_kamieniev.jpg"
+    },
+    {
+        "title": "Хроники приключений герцога де Маржода (СИ)",
+        "writer": "Александр Мычко",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Хроники приключений герцога де Маржода (СИ).txt",
+        "img_src": "1508744682_khroniki_prikliuchienii_ghiertsogha_die_marzhoda_-_alieksandr_mychko.jpg"
+    },
+    {
+        "title": "Хроники колониального фронтира (СИ)",
+        "writer": "Александр Мычко",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Хроники колониального фронтира (СИ).txt",
+        "img_src": "1508744449_khroniki_kolonialnogho_frontira_-_alieksandr_mychko.jpg"
+    },
+    {
+        "title": "Тень",
+        "writer": "Евгения Полянина",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Тень.txt",
+        "img_src": "1508571515_tien_-_ievghieniia_polianina.jpg"
+    },
+    {
+        "title": "Волчья песнь (СИ)",
+        "writer": "Олег Верещагин",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Волчья песнь (СИ).txt",
+        "img_src": "1508570245_volchia_piesn_-_oliegh_vierieshchaghin.jpg"
+    },
+    {
+        "title": "S-T-I-K-S. Дети подземелий (СИ)",
+        "writer": "Саят Хе",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/S-T-I-K-S. Дети подземелий (СИ).txt",
+        "img_src": "1508493195_s-t-i-k-s._dieti_podziemielii_-_saiat_khie.jpg"
+    },
+    {
+        "title": "Зверолов (СИ)",
+        "writer": "Степан Тырченков",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Зверолов (СИ).txt",
+        "img_src": "1508485518_zvierolov_-_stiepan_tyrchienkov.jpg"
+    },
+    {
+        "title": "Мобила (СИ)",
+        "writer": "Константин Чит",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Мобила (СИ).txt",
+        "img_src": "1508406770_mobila_-_konstantin_chit.jpg"
+    },
+    {
+        "title": "Паутина миров",
+        "writer": "Игорь Минаков",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Паутина миров.txt",
+        "img_src": "1508234513_pautina_mirov_-_ighor_minakov__maksim_khorsun.jpg"
+    },
+    {
+        "title": "Спецгруппа «Нечисть». Невеста Полоза",
+        "writer": "Александр Ищук",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Спецгруппа «Нечисть». Невеста Полоза.txt",
+        "img_src": "1508183577_spietsghruppa__niechist_._nieviesta_poloza_-_alieksandr_ishchuk.jpg"
+    },
+    {
+        "title": "Ученик жестокого бога (СИ)",
+        "writer": "Денис Куприянов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Ученик жестокого бога (СИ).txt",
+        "img_src": "1508143127_uchienik_zhiestokogho_bogha_-_dienis_kupriianov.jpg"
+    },
+    {
+        "title": "Игра на нервах (СИ)",
+        "writer": "Денис Деев",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Игра на нервах (СИ).txt",
+        "img_src": "1508139569_ighra_na_niervakh_-_dienis_dieiev.jpg"
+    },
+    {
+        "title": "Шут (СИ)",
+        "writer": "Кирилл Степанов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Шут (СИ).txt",
+        "img_src": "1508052890_shut_-_kirill_stiepanov.jpg"
+    },
+    {
+        "title": "Преторианец. Начало (СИ)",
+        "writer": "Д. К. Баймышев",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Преторианец. Начало (СИ).txt",
+        "img_src": "1508776230_prietorianiets._nachalo_-_aivengo.jpg"
+    },
+    {
+        "title": "Зона действия (СИ)",
+        "writer": "Виталий Саух",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Зона действия (СИ).txt",
+        "img_src": "1507795098_zona_dieistviia_-_vitalii_saukh.jpg"
+    },
+    {
+        "title": "Трансформация (СИ)",
+        "writer": "Валерий Старский",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Трансформация (СИ).txt",
+        "img_src": "1507793726_transformatsiia_-_valierii_starskii.jpg"
+    },
+    {
+        "title": "Третье пришествие. Ангелы ада",
+        "writer": "Виктор Точинов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Третье пришествие. Ангелы ада.txt",
+        "img_src": "1507634712_trietie_prishiestviie._anghiely_ada_-_viktor_tochinov__alieksandr_shchiogholiev.jpg"
+    },
+    {
+        "title": "Укради мою жизнь (СИ)",
+        "writer": "Олег Быстров",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Укради мою жизнь (СИ).txt",
+        "img_src": "1507541433_ukradi_moiu_zhizn_-_dielfin.jpg"
+    },
+    {
+        "title": "Бегство за грань реальности. Вперед в прошлое (СИ)",
+        "writer": "Лекс Дарк",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Бегство за грань реальности. Вперед в прошлое (СИ).txt",
+        "img_src": "1507449901_bieghstvo_za_ghran_riealnosti._vpieried_v_proshloie_-_dark_lieks.jpg"
+    },
+    {
+        "title": "Обезбашенный спецназ (СИ)",
+        "writer": "Вячеслав Соколов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Обезбашенный спецназ (СИ).txt",
+        "img_src": "1507363209_obiezbashiennyi_spietsnaz_-_viachieslav_sokolov.jpg"
+    },
+    {
+        "title": "Катраан (СИ)",
+        "writer": "Александр Виланов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Катраан (СИ).txt",
+        "img_src": "1507272854_katraan_-_alieksandr_vilanov.jpg"
+    },
+    {
+        "title": "Легенда Архангела (СИ)",
+        "writer": "Jane Miltrom",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Легенда Архангела (СИ).txt",
+        "img_src": "1507232162_lieghienda_arkhanghiela_-_jane_miltrom.jpg"
+    },
+    {
+        "title": "Тень",
+        "writer": "Александр Волков",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Тень.txt",
+        "img_src": "1507199670_tien_-_alieksandr_volkov.jpg"
+    },
+    {
+        "title": "Городу нужен хранящий (СИ)",
+        "writer": "Таня Гуркало",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Городу нужен хранящий (СИ).txt",
+        "img_src": "1507196860_gorodu_nuzhien_khraniashchii_-_tania_gurkalo.jpg"
+    },
+    {
+        "title": "Люди vs Боты (СИ)",
+        "writer": "Александр Комаров",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Люди vs Боты (СИ).txt",
+        "img_src": "1507195008_liudi_vs_boty_-_alieksandr_komarov.jpg"
+    },
+    {
+        "title": "Первородные (СИ)",
+        "writer": "Snire Kooper",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Первородные (СИ).txt",
+        "img_src": "1507100495_piervorodnyie_-_snire_kooper.jpg"
+    },
+    {
+        "title": "Русская зима",
+        "writer": "Алексей Изверин",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Русская зима.txt",
+        "img_src": "1507046307_russkaia_zima_-_alieksiei_izvierin.jpg"
+    },
+    {
+        "title": "Спасатель: Злой город",
+        "writer": "Александр Калмыков",
+        "genre": "Альтернативная история",
+        "release": "2017",
+        "book_path": "books/Спасатель: Злой город.txt",
+        "img_src": "1511987127_spasatiel_-_alieksandr_kalmykov.jpg"
+    },
+    {
+        "title": "СССР-2010",
+        "writer": "Александр Афанасьев",
+        "genre": "Альтернативная история",
+        "release": "2017",
+        "book_path": "books/СССР-2010.txt",
+        "img_src": "1508518802_sssr-2010_-_alieksandr_afanasiev.jpg"
+    },
+    {
+        "title": "Катарсис. Северная Башня",
+        "writer": "Виталий Храмов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Катарсис. Северная Башня.txt",
+        "img_src": "1506950535_katarsis._sieviernaia_bashnia_-_vitalii_khramov.jpg"
+    },
+    {
+        "title": "Клинок Богини, гость и раб",
+        "writer": "Анастасия Машевская",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Клинок Богини, гость и раб.txt",
+        "img_src": "1506846319_klinok_boghini_ghost_i_rab_-_anastasiia_mashievskaia.jpg"
+    },
+    {
+        "title": "Terra Nova. Строго на юг",
+        "writer": "Виталий Федоров",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Terra Nova. Строго на юг.txt",
+        "img_src": "1506774575_terra_nova._strogho_na_iugh_-_vitalii_fiodorov.jpg"
+    },
+    {
+        "title": "Перевертыш",
+        "writer": "Владимир Поселягин",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Перевертыш.txt",
+        "img_src": "1506759089_pierieviortysh_-_vladimir_posieliaghin.jpg"
+    },
+    {
+        "title": "Оружейник на Фронтире (СИ)",
+        "writer": "Trionix",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Оружейник на Фронтире (СИ).txt",
+        "img_src": "1506499333_oruzhieinik_na_frontirie_-_trionix.jpg"
+    },
+    {
+        "title": "Прибрежные племена (СИ)",
+        "writer": "Василий Горностаев",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Прибрежные племена (СИ).txt",
+        "img_src": "1506416067_pribriezhnyie_pliemiena_-_vasilii_gornostaiev.jpg"
+    },
+    {
+        "title": "Балтийская рапсодия",
+        "writer": "Александр Харников",
+        "genre": "Альтернативная история",
+        "release": "2017",
+        "book_path": "books/Балтийская рапсодия.txt",
+        "img_src": "1508518512_baltiiskaia_rapsodiia_-_alieksandr_kharnikov.jpg"
+    },
+    {
+        "title": "Суррогат Героя. Том I (СИ)",
+        "writer": "Александр Зайцев",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Суррогат Героя. Том I (СИ).txt",
+        "img_src": "1506253009_surroghat_gieroia._tom_i_-_alieksandr_zaitsiev.jpg"
+    },
+    {
+        "title": "Спецгруппа «Нечисть». Экспансия",
+        "writer": "Александр Ищук",
+        "genre": "Боевая фантастика",
+        "release": "2015",
+        "book_path": "books/Спецгруппа «Нечисть». Экспансия.txt",
+        "img_src": "1508183090_spietsghruppa___niechist__._ekspansiia_-_alieksandr_ishchuk.jpg"
+    },
+    {
+        "title": "Жернова войны (СИ)",
+        "writer": "Сердитый Коротыш",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Жернова войны (СИ).txt",
+        "img_src": "1505906811_zhiernova_voiny_-_korotysh_sierdityi.jpg"
+    },
+    {
+        "title": "Будни имперской разведки",
+        "writer": "Матвей Курилкин",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Будни имперской разведки.txt",
+        "img_src": "1505904148_budni_impierskoi_razviedki_-_matviei_kurilkin.jpg"
+    },
+    {
+        "title": "Замерзший (ЛП)",
+        "writer": "Эрин Боуман",
+        "genre": "Боевая фантастика",
+        "release": "2016",
+        "book_path": "books/Замерзший (ЛП).txt",
+        "img_src": "1510515032_zamierzshii_-_erin_bouman.jpg"
+    },
+    {
+        "title": "Снаг (СИ)",
+        "writer": "Эдуард Загурский",
+        "genre": "Боевая фантастика",
+        "release": "2016",
+        "book_path": "books/Снаг (СИ).txt",
+        "img_src": "1505819851_snagh_-_eduard_zaghurskii.jpg"
+    },
+    {
+        "title": "Тизер (СИ)",
+        "writer": "Артем Кочеровский",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Тизер (СИ).txt",
+        "img_src": "1505736081_tizier_-_artiem_kochierovskii.jpg"
+    },
+    {
+        "title": "А жить-то хочется (СИ)",
+        "writer": "Юлия Схейбал",
+        "genre": "Боевая фантастика",
+        "release": "2016",
+        "book_path": "books/А жить-то хочется (СИ).txt",
+        "img_src": "1505643063_a_zhit-to_khochietsia_-_iuliia_skhieibal.jpg"
+    },
+    {
+        "title": "Город в наследство (СИ)",
+        "writer": "Таня Гуркало",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Город в наследство (СИ).txt",
+        "img_src": "1505641212_gorod_v_nasliedstvo_-_tania_gurkalo.jpg"
+    },
+    {
+        "title": "Хроники Гелинора. Кровь Воинов",
+        "writer": "Павел Кувшинов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Хроники Гелинора. Кровь Воинов.txt",
+        "img_src": "1505579063_khroniki_gielinora._krov_voinov_-_paviel_kuvshinov.jpg"
+    },
+    {
+        "title": "Пешка в большой игре",
+        "writer": "Владимир Сухинин",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Пешка в большой игре.txt",
+        "img_src": "1505551386_pieshka_v_bolshoi_ighrie_-_vladimir_sukhinin.jpg"
+    },
+    {
+        "title": "Дневная битва",
+        "writer": "Питер Бретт",
+        "genre": "Боевая фантастика",
+        "release": "2016",
+        "book_path": "books/Дневная битва.txt",
+        "img_src": "1507387797_dnievnaia_bitva_-_pitier_briett.jpg"
+    },
+    {
+        "title": "Источник зла (СИ)",
+        "writer": "Василий Сахаров",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Источник зла (СИ).txt",
+        "img_src": "1505237386_istochnik_zla_-_vasilii_sakharov.jpg"
+    },
+    {
+        "title": "Если вернутся Боги",
+        "writer": "Иван Щукин",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Если вернутся Боги.txt",
+        "img_src": "1505205786_iesli_viernutsia_boghi_-_ivan_shchukin.jpg"
+    },
+    {
+        "title": "Вигнолийский замок",
+        "writer": "Даниил Аксенов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Вигнолийский замок.txt",
+        "img_src": "1505119538_vighnoliiskii_zamok_-_daniil_aksienov.jpg"
+    },
+    {
+        "title": "Резервация",
+        "writer": "Михаил Баковец",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Резервация.txt",
+        "img_src": "1505028787_rieziervatsiia_-_mikhail_bakoviets.jpg"
+    },
+    {
+        "title": "Жестокая игра. Жизнь",
+        "writer": "Павел Коршунов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Жестокая игра. Жизнь.txt",
+        "img_src": "1504867325_zhiestokaia_ighra._zhizn_-_paviel_korshunov.jpg"
+    },
+    {
+        "title": "Штормовой взгляд судьбы (СИ)",
+        "writer": "Юлия Чепухова",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Штормовой взгляд судьбы (СИ).txt",
+        "img_src": "1504855398_shtormovoi_vzghliad_sudby_-_iuliia_chiepukhova.jpg"
+    },
+    {
+        "title": "Четвертый",
+        "writer": "Сергей Калашников",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Четвертый.txt",
+        "img_src": "1504780894_chietviortyi_-_sierghiei_kalashnikov.jpg"
+    },
+    {
+        "title": "Надежда на прошлое, или Дао постапокалипсиса (СИ)",
+        "writer": "Евгений Шкиль",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Надежда на прошлое, или Дао постапокалипсиса (СИ).txt",
+        "img_src": "1504779951_nadiezhda_na_proshloie_ili_dao_postapokalipsisa_-_ievghienii_shkil.jpg"
+    },
+    {
+        "title": "Скошенная трава (СИ)",
+        "writer": "Екатерина Бердичева",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Скошенная трава (СИ).txt",
+        "img_src": "1504701252_skoshiennaia_trava_-_iekatierina_bierdichieva.jpg"
+    },
+    {
+        "title": "Шестерка воронов",
+        "writer": "Ли Бардуго",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Шестерка воронов.txt",
+        "img_src": "1504889531_shiestierka_voronov_-_li_bardugho.jpg"
+    },
+    {
+        "title": "Однополчане. Спасти рядового Краюхина",
+        "writer": "Валерий Большаков",
+        "genre": "Альтернативная история",
+        "release": "2017",
+        "book_path": "books/Однополчане. Спасти рядового Краюхина.txt",
+        "img_src": "1506160900_odnopolchanie._spasti_riadovogho_kraiukhina_-_valierii_bolshakov.jpg"
+    },
+    {
+        "title": "Соль и пламя. Вестница",
+        "writer": "Татьяна Зингер",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Соль и пламя. Вестница.txt",
+        "img_src": "1504544057_sol_i_plamia._viestnitsa_-_tatiana_zinghier.jpg"
+    },
+    {
+        "title": "Последнее желание",
+        "writer": "Анджей Сапковский",
+        "genre": "Боевая фантастика",
+        "release": "2013",
+        "book_path": "books/Последнее желание.txt",
+        "img_src": "1511704902_posliednieie_zhielaniie_-_andzhiei_sapkovskii.jpg"
+    },
+    {
+        "title": "Хочешь Жить – Стреляй Первым (СИ)",
+        "writer": "Виктор Тюрин",
+        "genre": "Боевая фантастика",
+        "release": "2016",
+        "book_path": "books/Хочешь Жить – Стреляй Первым (СИ).txt",
+        "img_src": "1504524615_khochiesh_zhit_-_strieliai_piervym_-_viktor_tiurin.jpg"
+    },
+    {
+        "title": "Капитан перехватчика",
+        "writer": "Наталья Бульба",
+        "genre": "Боевая фантастика",
+        "release": "2013",
+        "book_path": "books/Капитан перехватчика.txt",
+        "img_src": "1507020924_kapitan_pieriekhvatchika_-_natalia_bulba.jpg"
+    },
+    {
+        "title": "Человек с танком (СИ)",
+        "writer": "Анатолий Патман",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Человек с танком (СИ).txt",
+        "img_src": "1504361257_chieloviek_s_tankom_-_anatolii_patman.jpg"
+    },
+    {
+        "title": "Ар-Деко. Своя игра",
+        "writer": "Андрей Круз",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Ар-Деко. Своя игра.txt",
+        "img_src": "1501346580_ar-deko.-svoya-igra.jpg"
+    },
+    {
+        "title": "Параллель. Книга первая: Нуб (СИ)",
+        "writer": "Григорий Семух",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Параллель. Книга первая: Нуб (СИ).txt",
+        "img_src": "1504339586_paralliel._knigha_piervaia__nub_-_grighorii_siemukh.jpg"
+    },
+    {
+        "title": "Корпорация Лемнискату. И замкнется круг",
+        "writer": "Наталья Косухина",
+        "genre": "Боевая фантастика",
+        "release": "2016",
+        "book_path": "books/Корпорация Лемнискату. И замкнется круг.txt",
+        "img_src": "1510835626_korporatsiia_liemniskatu._i_zamknietsia_krugh_-_natalia_kosukhina.jpg"
+    },
+    {
+        "title": "Император Одиночной Игры (СИ)",
+        "writer": "D-Dart",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Император Одиночной Игры (СИ).txt",
+        "img_src": "1504253996_impierator_odinochnoi_ighry_-_d-dart.jpg"
+    },
+    {
+        "title": "Корпорация Лемнискату. И начнется отсчет",
+        "writer": "Наталья Косухина",
+        "genre": "Боевая фантастика",
+        "release": "2015",
+        "book_path": "books/Корпорация Лемнискату. И начнется отсчет.txt",
+        "img_src": "1511005476_korporatsiia_liemniskatu._i_nachnietsia_otschiet_-_natalia_kosukhina.jpg"
+    },
+    {
+        "title": "Принц Тор",
+        "writer": "Василий Сахаров",
+        "genre": "Боевая фантастика",
+        "release": "2014",
+        "book_path": "books/Принц Тор.txt",
+        "img_src": "1512908188_prints_tor_-_vasilii_sakharov.jpg"
+    },
+    {
+        "title": "Корпорация Лемнискату. И каждый день за веком век",
+        "writer": "Наталья Косухина",
+        "genre": "Боевая фантастика",
+        "release": "2016",
+        "book_path": "books/Корпорация Лемнискату. И каждый день за веком век.txt",
+        "img_src": "1510587951_korporatsiia_liemniskatu._i_kazhdyi_dien_za_viekom_viek_-_natalia_kosukhina.jpg"
+    },
+    {
+        "title": "Призрачные гончие (СИ)",
+        "writer": "Катерина Крещенская",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Призрачные гончие (СИ).txt",
+        "img_src": "1503729779_prizrachnyie_ghonchiie_-_katierina_krieshchienskaia.jpg"
+    },
+    {
+        "title": "Искажающие реальность (СИ)",
+        "writer": "Михаил Атаманов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Искажающие реальность (СИ).txt",
+        "img_src": "1503385823_iskazhaiushchiie_riealnost_-_mikhail_atamanov.jpg"
+    },
+    {
+        "title": "Эпоха Полтины. Декста Квинта (СИ)",
+        "writer": "Алан Нукланд",
+        "genre": "Боевая фантастика",
+        "release": "2016",
+        "book_path": "books/Эпоха Полтины. Декста Квинта (СИ).txt",
+        "img_src": "1503332106_epokha_poltiny._dieksta_kvinta_-_alan_nukland.jpg"
+    },
+    {
+        "title": "Зеленые и серые",
+        "writer": "Тимоти Зан",
+        "genre": "Боевая фантастика",
+        "release": "2008",
+        "book_path": "books/Зеленые и серые.txt",
+        "img_src": "1503216572_zielionyie_i_sieryie_-_timoti_zan.jpg"
+    },
+    {
+        "title": "Чёрные мундиры. Книга первая: линии мира (СИ)",
+        "writer": "Лесь Васильев",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Чёрные мундиры. Книга первая: линии мира (СИ).txt",
+        "img_src": "1503143589_chiornyie_mundiry._knigha_piervaia._linii_mira_-_lies_vasiliev.jpg"
+    },
+    {
+        "title": "Права мутанта (СИ)",
+        "writer": "Бронислав Кузнецов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Права мутанта (СИ).txt",
+        "img_src": "1503061433_prava_mutanta_-_bronislav_kuznietsov.jpg"
+    },
+    {
+        "title": "Спецгруппа «Нечисть»",
+        "writer": "Александр Ищук",
+        "genre": "Боевая фантастика",
+        "release": "2014",
+        "book_path": "books/Спецгруппа «Нечисть».txt",
+        "img_src": "1508182729_spietsghruppa___niechist___-_alieksandr_ishchuk.jpg"
+    },
+    {
+        "title": "Шустрый. Запорошенный рай (СИ)",
+        "writer": "Алексей Трефилов",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Шустрый. Запорошенный рай (СИ).txt",
+        "img_src": "1502953413_shustryi._zaporoshiennyi_rai_-_alieksiei_triefilov.jpg"
+    },
+    {
+        "title": "Узор судьбы",
+        "writer": "Михаил Светлый",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Узор судьбы.txt",
+        "img_src": "1502897690_uzor_sudby_-_mikhail_svietlyi.jpg"
+    },
+    {
+        "title": "Дредноут по имени Никки (СИ)",
+        "writer": "Дмитрий Чернояр",
+        "genre": "Боевая фантастика",
+        "release": "2017",
+        "book_path": "books/Дредноут по имени Никки (СИ).txt",
+        "img_src": "1502889998_driednout_po_imieni_nikki_-_dmitrii_chiernoiar.jpg"
+    }
+]
