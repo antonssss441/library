@@ -1,6 +1,4 @@
-books/
-images/
-*.png
+
 # Logs
 logs
 *.log
