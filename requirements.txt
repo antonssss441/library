@@ -3,3 +3,6 @@ httplib2==0.31.2
 lxml==6.0.4
 requests==2.32.5
 pathvalidate==3.3.1
+Jinja2==3.1.6
+livereload==2.7.1
+more-itertools==11.1.0
